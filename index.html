@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title></title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: black;
+}
+</style>
+</head>
+<body>
+
+<script>
+let on = true;
+
+// وميض كل 150 جزء من الثانية
+const flash = setInterval(() => {
+  document.body.style.background = on ? "white" : "black";
+  on = !on;
+}, 150);
+
+// بعد 60 ثانية يوقف ويثبت على أسود
+setTimeout(() => {
+  clearInterval(flash);
+  document.body.style.background = "black";
+}, 60000);
+
+</script>
+
+</body>
+</html>
